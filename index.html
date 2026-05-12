@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link href="style.css" rel="stylesheet">
+    <script src="script.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel B. Cunha</title>
+</head>
+<body>
+    <!---Classe para o cabeçalho contendo o menu de navegação--->
+    <header class="navegacao">
+        <nav>
+            <ul>
+                <li><a href="#SobreMim">Sobre mim</a></li>
+                <li><a href="#Formacao">Formação</a></li>
+                <li><a href="#Portifolio">Portfólio</a></li>
+                <li><a href="#Contato">Contato</a></li>
+            </ul>
+        </nav>
+        <!--Sobre mim-->
+        <div>
+            <section>
+                <article id="SobreMim">
+                    <header>
+                        <img src="img/gabrielcunha.jpg" alt="Imagem top">
+                        <h1>Gabriel Borges da Cunha <br>
+                            <span>Desenvolvedor Backend Java Spring Boot em formação</span>
+                        </h1>
+                    </header>
+                    <p>
+                    Sou estudante de Ciência da Computação e Análise e Desenvolvimento de Sistemas, com foco em projetar e desenvolver soluções backend robustas e escaláveis. <br>
+                    <br>
+                    Minha jornada na programação começou com uma base sólida em lógica e Programação Orientada a Objetos (POO), mas hoje meu foco principal é a construção de APIs RESTful completas com o ecossistema Spring. <br>
+                    <br>
+                    Gosto de codar aplicando boas práticas de Engenharia de Software, como Domain-Driven Design (DDD), uso de DTOs para segurança de dados, mapeamento inteligente de objetos e orquestração limpa de regras de negócio. <br>
+                    <br>
+                    Busco minha primeira oportunidade de estágio em desenvolvimento backend para aplicar meus conhecimentos na prática, colaborar em projetos reais e acelerar minha evolução tecnológica.
+                    </p>
+                    <ul class="lista-perfis">
+                        <li><a href="https://github.com/gabrielbcunha" target="_blank" class="btn">Meu GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/gabrielbcunha/" target="_blank" class="btn">Meu Linkedin</a></li>
+                     </ul>
+                </article>
+            </section>
+        
+        </div>
+    </header> 
+        <main>
+            <!--Minhas formações e cursos-->
+            <section id="Formacao">
+                <article>
+                    <header>
+                        <h2>Minhas Formações</h2>
+                    </header>
+                    <p>
+                    <ul class="lista-formacao">
+                        <li>CST Análise e Desenvolvimento de Sistemas - UNINTER (2024 - 2026) </li>
+                        <li>Bacharelado Ciência da Computação - UNINTER (2025 - 2028) </li>
+                        <li>Auxiliar Administrativo - SENAC (160 Horas) </li> 
+                    </ul>
+                    </p>
+                </article>
+            </section>             
+            <!--Meus projetos e portifólio-->
+            <section id="Portifolio">
+                <article>
+                    <header>
+                        <h2>Controle de Pedidos - Spring Boot</h2>
+                    </header>
+                    <p>
+                        Uma API RESTful robusta desenvolvida em Spring Boot para o gerenciamento de Clientes, Produtos e Pedidos. Este projeto foi construído aplicando boas práticas de Engenharia de Software, padrões arquiteturais de mercado e conceitos de Domain-Driven Design (DDD).
+                    </p>
+                    <a href="https://github.com/gabrielbcunha/controle-pedidos-springboot" target="_blank" class="btn">Link para repositório</a>
+                </article>
+            </section>
+
+            <section>
+                <article>
+                    <header>
+                        <h2>Controle de estoque - Spring Boot</h2>
+                    </header>
+                    <p>
+                        API REST desenvolvida em Java utilizando Spring Boot para gerenciamento simples de um estoque de Produtos.
+                    </p>
+                    <a href="https://github.com/gabrielbcunha/controle-estoque-springboot" target="_blank" class="btn">Link para repositório</a>
+                </article>
+            </section>            
+
+            <section>
+                <article>
+                    <header>
+                        <h2>Sistema de Gestão de Agricultura Familiar</h2>
+                    </header>
+                    <p>
+                        Sistema via console (terminal) criado para apoiar o resgistro e controle de informações na agricultura familiar, com fogo em organização de dados e aplicações de regras de negócio diárias (plantio, manejo, colheita e vendas).
+                    </p>
+                    <a href="https://github.com/gabrielbcunha/sistema-gestao-agricultura-familiar" target="_blank" class="btn">Link para repositório</a>
+                </article>
+            </section>       
+            <!--Formulário para contato-->
+            <section>
+                <article>
+                    <header>
+                        <h2>Deseja entrar em contato? Preencha seus dados abaixo</h2>
+                    </header>
+                    <p>
+                        <form id="formulario-contato">
+                            <label for="nome"> </label>
+                            <input type="text" id="nome" name="nome" placeholder="Insira seu nome" required>
+                            
+                            <br> 
+                            
+                            <label for="email"> </label>
+                            <input type="email" id="email" name="email" placeholder="Insira seu email de contato" required>
+                            
+                            <br>
+                            
+                            <label for="assunto"> </label>
+                            <input type="text" id="assunto" name="assunto" placeholder="Insira o assunto" required>
+                            
+                            <br>
+                            
+                            <label for="mensagem"> </label>
+                            <textarea id="mensagem" name="mensagem" placeholder="Insira sua mensagem aqui" required> </textarea>
+                            
+                            <br>
+
+                            <button type="submit">Enviar</button>
+
+                        </form>
+                    </p>
+                </article>
+            </section>               
+
+        </main>
+
+
+</body>
+</html>
+
+
+
+

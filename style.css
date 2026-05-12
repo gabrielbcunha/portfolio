@@ -1,0 +1,141 @@
+/*Configurações gerais (corpo da página)*/
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(0, 65, 14, 0.712);
+}
+
+/*Configurações para a classe navegação*/
+.navegacao {
+    width: 80%;
+    margin: auto;
+    max-width: 860px;
+}
+
+.navegacao nav ul, .lista-perfis {
+    margin: 20px 50px 0 0;
+    text-align: center;
+}
+
+.navegacao li {
+    display: inline-block;
+    list-style-type: none;
+    border: 1px solid, white;
+    margin-left: 10px;
+}
+
+.navegacao nav a {
+    background-color: rgb(0, 0, 0, 0.3);
+    padding: 16px;
+    display: block;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.navegacao nav a:hover {
+    background-color: rgb(0, 0, 0, 0.5);
+    color: #18ff7875;
+    transition: 0.3s;
+}
+
+.navegacao img {
+    max-width: 200px;
+    height: auto;
+    border-radius: 100px;
+    float: left;
+}
+
+.navegacao h1 {
+    padding: 70px;
+}
+
+/*Configuração para o conteúdo principal*/
+main {
+    width: 80%;
+    margin: auto;
+    max-width: 860px;
+}
+
+article {
+    background-color: rgba(2, 175, 138, 0.877);
+    padding: 16px;
+    margin-bottom: 32px;
+    margin-top: 32px;
+    border-radius: 6px;
+}
+
+article h2, article h1 {
+    border-bottom: 2px solid #cccccc;
+    background-color: #00af4975;
+    padding: 10px;
+    margin-top: 0;
+    border-radius: 6px;
+}
+
+article h1 {
+    color: rgb(238, 238, 238);
+    font-size: 30px;
+    text-shadow:  2px 2px 2px rgb(56, 55, 55);
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+
+article h2 {
+    color:rgb(255, 255, 255);
+    text-align: center;
+    text-shadow:  2px 2px 2px rgb(56, 55, 55);
+    justify-content: center;
+    display: flex;
+}
+
+/*Configurações para os botões*/
+.btn {
+    background-color: #00af4975;
+    display: block;
+    padding: 12px;
+    border-radius: 6px;
+    margin-left: auto;
+    width: fit-content;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+.btn:hover {
+    background-color: rgb(0, 0, 0, 0.5);
+    color: #18ff7875;
+    transition: 0.3s;
+}
+
+span {
+    font-size: 14px;
+}
+
+p {
+    color: rgb(238, 236, 236);
+    text-shadow: 2px 2px 2px rgb(56, 55, 55);
+    font-size: 20px;
+}
+
+/*Configurações para a lista de formação*/
+.lista-formacao {
+    font-size: 30px;
+    text-align: justify;
+    justify-content: center;
+}
+
+.lista-formacao nav ul {
+    margin: 20px 50px 0 0;
+    text-align: right;
+}
+
+.lista-formacao li {
+    color: white;
+    text-shadow: 2px 2px 2px rgb(56, 55, 55);
+    display: inline-block;
+    list-style-type: none;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
