@@ -2,25 +2,31 @@ document.addEventListener('DOMContentLoaded', () => {
     const formulario = document.getElementById('formulario-contato');
 
     if (formulario) {
-        formulario.addEventListener('submit', async (event) => {
+        formulario.addEventListener('submit', (event) => {
+            // Impede o comportamento padrão de recarregar a página
             event.preventDefault(); 
 
-            // Extrai os dados dos inputs do formulário
-            const formData = new FormData(formulario);
-            const dadosContato = Object.fromEntries(formData.entries());
+            // Captura os valores dos campos
+            const nome = document.getElementById('nome').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const mensagem = document.getElementById('mensagem').value.trim();
 
-            try {
-                /* Faz a requisição simulada para o backend
-                Verifica se a resposta do servidor foi bem-sucedida (Status 2xx)
-                Limpa os campos após o envio */
-                
-                alert('Mensagem enviada com sucesso!');
-                formulario.reset(); 
-                
-            } catch (error) {
-                console.error('Falha na requisição:', error);
-                alert('Não foi possível conectar ao servidor!');
+            //Validação de campos vazios
+            if (nome === '' || email === '' || mensagem === '') {
+                alert('Por favor, preencha todos os campos obrigatórios (Nome, E-mail e Mensagem).');
+                return; // Para a execução da função aqui, impedindo o envio
             }
+
+            //Validação do formato de e-mail
+            const regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!regexEmail.test(email)) {
+                alert('Por favor, insira um e-mail válido (exemplo: usuario@dominio.com).');
+                return;
+            }
+
+            // 3. Simulação do envio 
+            alert('Mensagem enviada com sucesso!');
+            formulario.reset(); // Limpa os campos do formulário
         });
     }
 });
